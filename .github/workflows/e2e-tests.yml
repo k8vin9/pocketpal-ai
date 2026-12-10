@@ -15,7 +15,7 @@ env:
 
 jobs:
   build-android:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     env:
       # Declared here rather than in android/gradle.properties: llama.rn's own
       # android/gradle.properties sets rnllamaBuildFromSource, and a subproject's
